@@ -1,0 +1,8 @@
+Comando uname -a:
+Muestra información general del sistema operativo y del kernel, como la distribución, la versión, la arquitectura y la fecha de compilación. Es útil para identificar el entorno en el que está funcionando un servidor y verificar que la configuración sea la esperada.
+
+Comando whoami:
+Muestra el nombre del usuario actual que está ejecutando los comandos. Es útil para confirmar la identidad del usuario con el que se está administrando un sistema o servidor.
+
+Por qué es importante conocer esta información:
+Porque permite diagnosticar problemas, verificar permisos, confirmar el entorno de ejecución y mantener un control adecuado de los sistemas administrados.
